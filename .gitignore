@@ -1,0 +1,18 @@
+# Local Python environment and caches
+venv/
+__pycache__/
+*.py[cod]
+
+# User-provided source data and generated results
+input/
+output/
+*.csv
+
+# Operating-system files
+.DS_Store
+
+# Local configuration and secrets
+.env
+.env.*
+*.key
+*.pem
